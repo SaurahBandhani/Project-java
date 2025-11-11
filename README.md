@@ -1,7 +1,7 @@
 # 🐾 Pet Adoption Portal using Java
 
-### Developed by **Harsh Bhardwaj**  
-📧 UID : 23BCS13058  
+### Developed by **Saurabh Bandhani**  
+📧 UID : 23BCS11113  
 🎓 B.E. CSE, Chandigarh University   
 
 ---
